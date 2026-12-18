@@ -4,6 +4,14 @@ import '../styles/projects.css';
 const publications = [
     {
         year: '2026',
+        title: 'Alignments in the emptiest regions of the universe: intrinsic alignments of galaxies around voids in the FLAMINGO simulations',
+        context:
+            'Using the FLAMINGO hydrodynamical simulations, I present the first measurement of the void-galaxy alignment signal in hydrodynamical simulations. I constrain the void-galaxy alignment amplitude and void bias as a function of void radius, and show that baryonic feedback has negligible impact on the alignment signal — opening a path towards joint modelling of void statistics and intrinsic alignments.',
+        link: 'https://arxiv.org/abs/2612.29185',
+        journal: 'arXiv',
+    },
+    {
+        year: '2026',
         title: 'Assembly bias and the redshift evolution of intrinsic alignments for LRGs',
         context:
             'Using the FLAMINGO hydrodynamical simulations, I investigate how intrinsic alignments depend on halo formation history in addition to halo mass. The work demonstrates an assembly-bias signal in galaxy and halo alignments and develops an empirical model for their mass and redshift evolution.',

@@ -54,9 +54,9 @@ const entries = [
   {
     title: '2026',
     cardTitle: 'Intrinsic Alignment Modelling',
-    cardSubtitle: 'TATT-M, assembly bias & redshift evolution',
+    cardSubtitle: 'TATT-M, assembly bias, redshift evolution & void alignments',
     cardDetailedText:
-      'Developed the mass-dependent TATT-M intrinsic-alignment model and studied the redshift and assembly-history dependence of galaxy alignments. Current work also investigates intrinsic alignments around cosmic voids.',
+      'Developed the mass-dependent TATT-M intrinsic-alignment model and studied the redshift and assembly-history dependence of galaxy alignments. Also presented the first measurement of the void-galaxy alignment signal in hydrodynamical simulations using FLAMINGO, showing negligible impact of baryonic feedback.',
     date: '2026'
   },
   {
